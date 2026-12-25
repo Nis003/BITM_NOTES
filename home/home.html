@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>BITM Notes - Home</title>
+
+<link href="home.css" rel="stylesheet"/></head>
+<body>
+<!-- HEADER -->
+<div class="header">
+<p>Your Learning Partner</p>
+</div>
+<!-- NAVIGATION BAR -->
+<div class="navbar">
+<a href="home.html">Home</a>
+<div class="nav-dropdown">
+<button id="semester-button" onclick="toggleDropdown()">
+            Semester ▾
+        </button>
+<div class="dropdown-menu" id="dropdown-menu">
+<a href="../semesters/semester1/semester1.html">1st Semester</a>
+<a href="../semesters/semester2/semester2.html">2nd Semester</a>
+<a href="../semesters/semester3/semester3.html">3rd Semester</a>
+<a href="../semesters/semester4/semester4.html">4th Semester</a>
+<a href="../semesters/semester5/semester5.html">5th Semester</a>
+<a href="../semesters/semester6/semester6.html">6th Semester</a>
+<a href="../semesters/semester7/semester7.html">7th Semester</a>
+<a href="../semesters/semester8/semester8.html">8th Semester</a>
+</div>
+</div>
+<a href="../about/about.html">About Us</a>
+<a href="../contact/contact.html">Contact</a>
+
+</div>
+<!-- WELCOME SECTION -->
+<div class="welcome">
+<h2>Welcome to BITM Notes</h2>
+<p>
+        We provide digital notes, important questions,
+        practical materials and BITM related news.
+    </p>
+<button onclick="document.getElementById('subject-section').scrollIntoView({behavior:'smooth'})">
+        Explore Notes
+    </button>
+</div>
+<!-- SUBJECT SECTION -->
+<div class="subject-section" id="subject-section">
+<h1 id="section-title">BITM Study Materials</h1>
+<p id="section-description">
+        Select Semester from the Navigation Bar to explore subjects.
+    </p>
+<!-- BITM NOTES MOVING CARDS -->
+<div class="ads-slider">
+<button aria-label="Move left" class="ads-arrow" id="ads-left" type="button">‹</button>
+<div class="ads-track" id="ads-track">
+<div class="card">
+<h3>📢 BITM Notes Updates</h3>
+<p></p>
+</div>
+<div class="card">
+<h3>📚 Study Materials</h3>
+<p></p>
+</div>
+<div class="card">
+<h3>📝 Exam Preparation</h3>
+<p></p>
+</div>
+<div class="card">
+<h3>💡 Website Notice</h3>
+<p></p>
+</div>
+<!-- Duplicate cards for continuous movement -->
+<div aria-hidden="true" class="card">
+<h3>📢 BITM Notes Updates</h3>
+<p></p>
+</div>
+<div aria-hidden="true" class="card">
+<h3>📚 Study Materials</h3>
+<p></p>
+</div>
+<div aria-hidden="true" class="card">
+<h3>📝 Exam Preparation</h3>
+<p></p>
+</div>
+<div aria-hidden="true" class="card">
+<h3>💡 Website Notice</h3>
+<p></p>
+</div>
+</div>
+<button aria-label="Move right" class="ads-arrow" id="ads-right" type="button">›</button>
+</div>
+<!-- SUBJECT LIST -->
+<div class="subject-list hidden" id="subject-list">
+<div class="subject-heading">
+<span id="semester-name"></span>
+<span class="change-button" onclick="changeSemester()">
+                Change
+            </span>
+</div>
+<div id="subjects"></div>
+</div>
+<!-- SUBJECT CONTENT -->
+<div class="content-section hidden" id="subject-content">
+<button class="back-button" onclick="backToSubjects()">
+            ← Back to Subjects
+        </button>
+<h1 id="content-title"></h1>
+<p id="content-description"></p>
+<h2>Chapters and Notes</h2>
+<div id="chapters"></div>
+</div>
+</div>
+<!-- FOOTER -->
+<div class="footer">
+<h3>BITM Notes</h3>
+<p>Learn Today, Lead Tomorrow.</p>
+<p>© 2026 BITM Notes. All Rights Reserved.</p>
+</div>
+
+<script defer="True" src="home.js"></script></body>
+</html>

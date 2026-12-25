@@ -1,0 +1,444 @@
+/* GENERAL */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fa;
+}
+
+/* HEADER */
+.header {
+    background-color: blue;
+    color: white;
+    text-align: center;
+    padding: 0.5px;
+    margin: 1px 1px 2px;
+    border-radius: 10px;
+}
+
+/* NAVIGATION BAR */
+.navbar {
+    background: linear-gradient(90deg, #a50000, #c62828);
+    border: 3px solid transparent;
+    border-radius: 25px;
+    padding: 15px 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    position: sticky;
+
+    top: 0;
+    z-index: 1000;
+
+    margin-bottom: 30px;
+}
+
+.navbar > a,
+.nav-dropdown > button {
+    color: white; 
+    text-decoration: none;
+    font-size: 17px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    transition: 0.3s;
+}
+
+.navbar > a:hover,
+.nav-dropdown > button:hover {
+    color: yellow;
+    transform: translateY(-3px);
+}
+
+/* SEMESTER DROPDOWN */
+.nav-dropdown {
+    position: relative;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 190px;
+    background-color: #111;
+    border-radius: 10px;
+    padding: 8px;
+    margin-top: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.dropdown-menu.show {
+    display: block;
+}
+
+.dropdown-menu a {
+    display: block;
+    padding: 12px;
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    border-radius: 6px;
+}
+
+.dropdown-menu a:hover {
+    background-color: #333;
+    color: yellow;
+}
+
+/* WELCOME SECTION */
+.welcome {
+    background-color: blue;
+    color: white;
+    text-align: center;
+    padding: 10px 20px;
+    border-radius: 10px;
+    margin: 15px;
+}
+
+.welcome h2 {
+    font-size: 30px;
+}
+
+.welcome p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.welcome button {
+    background-color: green;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.welcome button:hover {
+    background-color: darkgreen;
+}
+
+/* SUBJECT SECTION */
+.subject-section {
+    padding: 10px 15px;
+    text-align: center;
+    min-height: 150px;
+    scroll-margin-top: 90px;
+}
+
+.subject-section h1 {
+    color: #172033;
+    font-size: 26px;
+}
+
+.subject-section > p {
+    color: #64748b;
+}
+
+.subject-list {
+    max-width: 750px;
+    margin: 25px auto;
+    text-align: left;
+}
+
+/* SUBJECT HEADING */
+.subject-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #64748b;
+    margin-bottom: 15px;
+    font-size: 17px;
+}
+
+.change-button {
+    color: #5146d8;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* SUBJECT CARD */
+.subject-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 22px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.subject-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+}
+
+.subject-icon {
+    min-width: 70px;
+    height: 70px;
+    background-color: #eeeeff;
+    color: #5146d8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 17px;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.subject-info {
+    flex: 1;
+}
+
+.subject-info h2 {
+    margin: 0 0 7px;
+    color: #172033;
+    font-size: 21px;
+}
+
+.subject-info p {
+    margin: 5px 0;
+    color: #64748b;
+}
+
+.subject-code {
+    color: #5146d8 !important;
+}
+
+/* SUBJECT CONTENT */
+.content-section {
+    max-width: 750px;
+    margin: 25px auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: left;
+    scroll-margin-top: 90px;
+}
+
+.content-section h1 {
+    color: #172033;
+}
+
+.back-button {
+    background-color: #5146d8;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.chapter-card {
+    padding: 18px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+.chapter-card h3 {
+    color: #172033;
+}
+
+.note-button {
+    background-color: #5146d8;
+    color: white;
+    padding: 9px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 5px 5px 0 0;
+}
+
+.note-button:hover {
+    background-color: #382da8;
+}
+/* FOOTER */
+.footer {
+    background-color: rgba(0, 0, 255, 0.85);
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin: 10px 10px 10px;
+    border-radius: 10px;
+}
+
+
+/* BITM NOTES MOVING CARDS */
+.ads-slider {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 25px auto 35px;
+    padding: 8px 0;
+}
+
+.ads-track {
+    display: flex;
+    flex: 1;
+    min-width: 0;
+    gap: 18px;
+    overflow-x: auto;
+    scroll-behavior: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    padding: 10px 4px 16px;
+    cursor: grab;
+    touch-action: pan-y;
+    user-select: none;
+}
+
+.ads-track::-webkit-scrollbar {
+    display: none;
+}
+
+.ads-track:active {
+    cursor: grabbing;
+}
+
+.card {
+    flex: 0 0 280px;
+    min-height: 185px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: white;
+    border: 1px solid #e1e5ef;
+    border-radius: 17px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+    transition: 0.25s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 7px 20px rgba(0,0,0,0.13);
+}
+
+.card h3 {
+    margin: 0 0 12px;
+    color: #172033;
+    font-size: 19px;
+}
+
+.card p {
+    margin: 0;
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.ads-arrow {
+    flex: 0 0 42px;
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 50%;
+    background: #172033;
+    color: white;
+    font-size: 23px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* LEFT ARROW */
+.ads-arrow:first-child {
+    margin-right: auto;
+}
+
+/* RIGHT ARROW */
+.ads-arrow:last-child {
+    margin-left: auto;
+}
+
+.ads-arrow:hover {
+    background: #5146d8;
+    transform: scale(1.06);
+}
+
+@media(max-width: 600px) {
+    .ads-slider {
+        gap: 5px;
+    }
+
+    .ads-arrow {
+        flex-basis: 32px;
+        width: 32px;
+        height: 32px;
+        font-size: 19px;
+    }
+
+    .card {
+        flex-basis: 235px;
+        min-height: 165px;
+        padding: 20px;
+    }
+}
+
+/* HIDE */
+.hidden {
+    display: none;
+}
+
+/* MOBILE RESPONSIVE */
+@media(max-width: 600px) {
+
+    .navbar {
+        gap: 15px;
+        padding: 15px 8px;
+        justify-content: space-around;
+        flex-wrap: wrap;
+    }
+
+    .navbar > a,
+    .nav-dropdown > button {
+        font-size: 14px;
+    }
+
+    .dropdown-menu {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .welcome h2 {
+        font-size: 24px;
+    }
+
+    .subject-card {
+        gap: 12px;
+        padding: 15px;
+    }
+
+    .subject-icon {
+        min-width: 55px;
+        height: 55px;
+        font-size: 20px;
+    }
+
+    .subject-info h2 {
+        font-size: 17px;
+    }
+
+    .subject-info p {
+        font-size: 13px;
+    }
+
+    .content-section {
+        padding: 18px;
+    }
+}
